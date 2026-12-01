@@ -1,0 +1,11 @@
+{
+  // Correcteur d'orthographe : anglais (code) + français (textes de l'app)
+  "cSpell.language": "en,fr",
+
+  // Les extensions Java ne doivent pas importer le dossier android/ de React Native
+  // (c'est la source du faux "Gradle: Build Error" dans la barre d'état)
+  "java.import.gradle.enabled": false,
+  "java.import.maven.enabled": false,
+  "gradle.autoDetect": "off",
+  "java.configuration.updateBuildConfiguration": "disabled"
+}
